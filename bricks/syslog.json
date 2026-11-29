@@ -1,0 +1,12 @@
+{
+    "name": "syslog",
+    "repo": "github.com/mseminatore/clay-syslog",
+    "description": "Simple syslog client and server: send log messages to a syslog server",
+    "tags": [
+        "syslog",
+        "logging",
+        "network",
+        "udp"
+    ],
+    "license": "MIT"
+}
