@@ -1,18 +1,18 @@
 # clay-registry
 
-A list of [Clay](https://github.com/mseminatore/clay) bricks, for finding them. It is not where
-bricks live: every brick stays in its own Git repository, and `clay bricks add <url>` installs
-from there as it always has. This repository only holds links, one small JSON file per brick, so
-that `clay bricks search` (and this README's table) can find them.
+The Clay registry is a list of [Clay](https://github.com/mseminatore/clay) bricks, to help with discovery. Bricks
+do not live in the registry. Each brick is hosted in its own Git repository, and `clay bricks add <url>` installs
+bricks from that location. This repository only holds links, one small JSON file per brick, so
+that `clay bricks search` and `clay bricks info` (and this README's table) can find them.
 
-**Listing is not vetting.** Entries are checked by CI for being well formed and installable; nobody
+**Listing is not vetting.** Entries are checked by CI for being well-formed and installable; nobody
 reviews a brick's code. A brick runs code on your machine when you import it, and a native brick
-compiles and runs C code. Read a brick before you depend on it, as you would any dependency, and
+compiles and runs C code. Read and evaluate a brick before you depend on it, as you would any dependency, and
 pin it (`clay bricks add <url>@<tag>`; `brick.lock` records the commit).
 
 ## Bricks
 
-The list is [BRICKS.md](https://github.com/mseminatore/clay-registry/blob/index/BRICKS.md),  on the `index` branch,
+The list is [BRICKS.md](https://github.com/mseminatore/clay-registry/blob/index/BRICKS.md), on the `index` branch,
 rebuilt by CI from `bricks/*.json` whenever `main` changes and once a day, next to the `index.json`
 that `clay bricks search` reads. Each rebuild reads every brick's own `brick.json`, so a new version
 of a brick shows up within a day with no change here. (`main` only takes pull requests, so the generated files live on a
