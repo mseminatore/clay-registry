@@ -1,0 +1,15 @@
+{
+    "name": "mdns",
+    "repo": "github.com/mseminatore/clay-mdns",
+    "description": "Multicast DNS (Bonjour/Avahi): advertise services on the local network, and optionally browse or listen for them",
+    "tags": [
+        "mdns",
+        "dns-sd",
+        "bonjour",
+        "avahi",
+        "discovery",
+        "network",
+        "udp"
+    ],
+    "license": "MIT"
+}
