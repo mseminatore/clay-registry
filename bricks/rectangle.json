@@ -1,0 +1,11 @@
+{
+  "name": "rectangle",
+  "repo": "github.com/mseminatore/clay-rect",
+  "description": "A basic rectangle class: area, perimeter and center, point and rectangle containment, intersection and union, and in-place move, resize, inflate and scale",
+  "tags": [
+    "geometry",
+    "rectangle",
+    "graphics"
+  ],
+  "license": "MIT",
+}
