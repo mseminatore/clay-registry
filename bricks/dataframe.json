@@ -1,0 +1,7 @@
+{
+  "name": "dataframe",
+  "repo": "github.com/mseminatore/clay-dataframe",
+  "description": "Dataframes like a small pandas: typed columns to select, filter, sort, group, join and summarize, CSV and SQLite in and out, seeded shuffle and split, and hand-offs to the ann and plot bricks",
+  "tags": ["dataframe", "data-analysis", "tables", "csv", "sqlite", "statistics", "machine-learning", "pandas"],
+  "license": "MIT"
+}
