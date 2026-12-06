@@ -1,0 +1,7 @@
+{
+  "name": "learn",
+  "repo": "github.com/mseminatore/clay-learn",
+  "description": "Machine learning beyond neural networks: k-nearest neighbours, baselines, scaling and k-NN imputing, pipelines, metrics, splits, cross-validation and grid search, with ann networks as models",
+  "tags": ["machine-learning", "knn", "metrics", "cross-validation", "classification", "regression", "imputation", "scikit-learn"],
+  "license": "MIT"
+}
