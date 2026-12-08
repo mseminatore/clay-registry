@@ -1,7 +1,7 @@
 {
   "name": "learn-native",
   "repo": "github.com/mseminatore/clay-learn-native",
-  "description": "A C kernel for the learn brick: k-nearest-neighbour search and k-NN imputer distances, with the same results as learn's own Clay code, 5 to 25 times faster",
+  "description": "A C kernel for the learn brick: k-nearest-neighbour search, k-NN imputer distances and logistic regression fitting, with the same results as learn's own Clay code, 5 to 25 times faster",
   "tags": ["machine-learning", "knn", "imputation", "performance", "native"],
   "license": "MIT"
 }
