@@ -1,0 +1,16 @@
+{
+  "name": "ukanren",
+  "repo": "github.com/mseminatore/clay-ukanren",
+  "description": "Relational (logic) programming: microKanren with miniKanren conveniences, for finding the values that make a set of relations true",
+  "tags": [
+    "logic-programming",
+    "relational",
+    "minikanren",
+    "microkanren",
+    "search",
+    "unification"
+  ],
+  "license": "MIT",
+  "native": false,
+  "version": "0.1.0"
+}
